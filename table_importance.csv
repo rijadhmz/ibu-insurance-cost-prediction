@@ -1,0 +1,9 @@
+,mean,std,share_%
+smoker_yes,10429.0,735.0,64.0
+bmi,3153.0,408.0,19.0
+age,2370.0,221.0,15.0
+children,216.0,76.0,1.0
+region_northwest,32.0,51.0,0.0
+region_southwest,18.0,25.0,0.0
+region_southeast,8.0,38.0,0.0
+sex_male,-21.0,31.0,-0.0
