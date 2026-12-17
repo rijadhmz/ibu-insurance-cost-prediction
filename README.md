@@ -1,4 +1,4 @@
-# Predicting Medical Insurance Charges
+#  Predicting Medical Insurance Charges
 
 IBU 511 Machine Learning, final project. Author: Rijad Hamzić.
 
@@ -10,16 +10,18 @@ Kaggle, "Medical Cost Personal Datasets": https://www.kaggle.com/datasets/mirich
 File: `insurance.csv` (1,338 rows, 1,337 after removing one duplicate).
 
 ## How to run
-1. Put `insurance.csv` in the same folder as `insurance_analysis.ipynb`. In Google Colab, upload it in the Files panel on the left.
-2. Open the notebook and choose Run all.
+1. Open `code/insurance_analysis.ipynb` (Google Colab or Jupyter). The data file `code/insurance.csv` must be in the same folder as the notebook. In Google Colab, upload it in the Files panel on the left.
+2. Choose Run all.
 3. Wait about 15 minutes.
 
 Packages are listed in `requirements.txt` (Python 3.13.18, scikit-learn 1.6.1).
 
 ## What it produces
-Result tables (`.csv`) and figures (`.png`) are saved in the same folder: the model comparison, feature importance, learning curve, predicted versus actual values and the largest errors.
+Result tables (`.csv`) and figures (`.png`) are saved in the same folder as the notebook. The saved copies from the final run are in `results/`: the model comparison, feature importance, learning curve, predicted versus actual values and the largest errors.
 
-## Files
-- `insurance_analysis.ipynb`: the full analysis, run top to bottom.
-- `analysis_simple.py`: the same analysis as a plain script.
+## Folders
+- `code/`: `insurance_analysis.ipynb` (the full analysis, run top to bottom) and `insurance.csv` (the data).
+- `results/`: result tables and figures from the final run.
+- `paper/`: the final paper (PDF and Word).
+- `slides/`: the presentation.
 - `requirements.txt`: required packages.
