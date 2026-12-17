@@ -1,0 +1,27 @@
+,,rmse,rmse,mae,mae,r2,r2
+,,mean,std,mean,std,mean,std
+group,model,,,,,,
+all,baseline (average),12108.551,761.161,9123.709,470.332,-0.007,0.008
+all,gradient boosting,4849.371,351.945,2834.973,158.466,0.837,0.023
+all,linear + interactions,4912.513,477.725,2973.842,240.546,0.833,0.027
+all,linear regression,6141.497,463.749,4288.095,291.019,0.74,0.031
+all,random forest,4876.166,366.522,2706.43,186.508,0.835,0.025
+all,random forest (tuned),4515.922,427.953,2494.902,177.524,0.859,0.024
+non-smokers,baseline (average),7751.934,308.407,6644.986,316.152,,
+non-smokers,gradient boosting,5038.759,424.411,2987.745,193.807,,
+non-smokers,linear + interactions,4644.66,547.48,2553.439,221.032,,
+non-smokers,linear regression,5030.693,483.726,3112.629,218.12,,
+non-smokers,random forest,5064.472,422.42,2855.553,209.059,,
+non-smokers,random forest (tuned),4677.082,533.836,2570.267,222.823,,
+smokers,baseline (average),21686.273,1559.053,18412.83,1640.364,,
+smokers,gradient boosting,3888.598,1198.919,2256.875,466.859,,
+smokers,linear + interactions,5746.082,963.366,4548.198,567.289,,
+smokers,linear regression,9148.522,770.928,8687.953,520.797,,
+smokers,random forest,3948.91,1107.097,2137.869,472.414,,
+smokers,random forest (tuned),3694.55,1111.01,2214.782,441.284,,
+top 10%,baseline (average),29385.741,2137.859,28884.087,2161.668,,
+top 10%,gradient boosting,6048.294,1893.737,3343.498,1105.25,,
+top 10%,linear + interactions,7311.433,1850.116,5271.341,1165.903,,
+top 10%,linear regression,9503.025,1524.449,8487.539,1057.894,,
+top 10%,random forest,6108.08,1756.355,3198.967,1007.045,,
+top 10%,random forest (tuned),5925.681,1812.672,3354.472,1026.579,,
